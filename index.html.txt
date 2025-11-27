@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cute Pink Tulip</title>
+    <style>
+        body {
+            background-color: #ffe6f2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: #d63384;
+            margin-bottom: 20px;
+        }
+
+        .tulip {
+            width: 40px;
+            animation: grow 4s ease-in-out forwards;
+            transform-origin: bottom center;
+        }
+
+        @keyframes grow {
+            0% { transform: scale(0.1); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🌷 Cute Pink Tulip Growing 🌷</h1>
+
+    <svg class="tulip" viewBox="0 0 100 200">
+        <rect x="45" y="80" width="10" height="110" fill="#3e8e41" />
+        <path d="M50 20 C20 60, 20 100, 50 120 C80 100, 80 60, 50 20" fill="#ff4da6" />
+        <path d="M50 40 C35 70, 35 95, 50 110 C65 95, 65 70, 50 40" fill="#ff66b3" />
+    </svg>
+
+</body>
+</html>
+S
